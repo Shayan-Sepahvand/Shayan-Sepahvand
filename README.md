@@ -1,89 +1,39 @@
-### Hello | Bonjour | Guten Tag | سلام | こんにちは 👋
+# Shayan Sepahvand
 
-Hi, I'm **Shayan Sepahvand**, a PhD candidate in Mechanical Engineering (Robotics) at **Toronto Metropolitan University (TMU)**, working in the **Robotics, Mechatronics and Automation Laboratory (RMAL)**.
+**Aerial robotics · Visual servoing · Force control**
 
-My research focuses on **aerial manipulation, continuum robotics, visual servoing, force control, and autonomous robotic systems**. I am particularly interested in developing perception and control methods for **tendon-driven aerial continuum manipulators**, including vision-based manipulation, hybrid vision/force control, and learning-based robotic control.
+[Project guide](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/PROJECTS.md) · [Publications and talks](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/PUBLICATIONS.md) · [Google Scholar](https://scholar.google.com/citations?user=rj90IiIAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-7023-3326) · [ResearchGate](https://www.researchgate.net/profile/Shayan-Sepahvand) · [LinkedIn](https://ca.linkedin.com/in/shayan-sepahvand-ba9977176)
 
----
+I’m a PhD candidate in Mechanical Engineering at **Toronto Metropolitan University**. In the [Robotics, Mechatronics and Automation Laboratory](https://www.torontomu.ca/rmal/), I build flying robots that use cameras to guide their motion and force feedback to handle objects.
 
-### 🔬 Research Interests
+My work on image-based visual servoing helps a quadrotor follow a moving vehicle and find a place to land. I also study how a drone can turn a valve with two flexible arms without losing its grip.
 
-- 🤖 Continuum Robotics
-- 🚁 Aerial Manipulation
-- 👁️ Visual Servoing
-- 🦾 Hybrid Vision/Force Control
-- 🧠 Deep Learning for Robotics
-- 📐 Robot Kinematics and Dynamics
-- 🛰️ Autonomous Robotic Systems
-- 🧭 Motion Planning and Control
+<p align="center">
+  <a href="https://github.com/Shayan-Sepahvand/ROS-IBVS">
+    <img src="https://raw.githubusercontent.com/Shayan-Sepahvand/Shayan-Sepahvand/main/output2.gif" width="480" alt="A quadrotor follows a ground vehicle in the lab. The inset shows the markers from the onboard camera.">
+  </a>
+  <br>
+  <em>Tracking a moving vehicle in the lab. The inset shows the view from the quadrotor.</em>
+</p>
 
----
+## Projects
 
-### 🛠️ Tools & Technologies
+| Project | What I worked on | Explore |
+| --- | --- | --- |
+| [Dual-arm valve turning](https://github.com/Shayan-Sepahvand/DACM_Valve) | Coordinating two tendon-driven arms to grip and turn a valve while regulating contact force. | [Results](https://github.com/Shayan-Sepahvand/DACM_Valve#simulation-results) · [Paper](https://doi.org/10.1016/j.mechmachtheory.2026.106706) |
+| [Hybrid vision and force control](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/PROJECTS.md#vision-and-force-control) | Aligning a tool with lines in the camera image while controlling how hard it presses on a surface. | [Preprint](https://arxiv.org/abs/2604.18961) |
+| [Quadrotor tracking](https://github.com/Shayan-Sepahvand/ROS-IBVS) | Using image moments and a self-organizing neural network to follow a moving target. | [ROS scripts](https://github.com/Shayan-Sepahvand/ROS-IBVS/tree/main/src/mibvs/src) · [Paper](https://doi.org/10.1007/s12555-024-0367-5) |
+| [Autonomous landing](https://github.com/Shayan-Sepahvand/quadrotor_landing) | Combining RGB-D terrain measurements, fuzzy logic and visual SLAM to choose a landing site. | [Demo](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/output.gif) · [Paper](https://doi.org/10.3390/drones8100594) |
+| [Deep visual servoing](https://doi.org/10.1109/ICUAS65942.2025.11007902) | Guiding a quadrotor with learned keypoints when the target has no artificial markers. | [Demo](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/output3.gif) · [Video](https://www.youtube.com/watch?v=Dd2Her8Ly-E) |
+| [Continuum arm inverse kinematics](https://github.com/Shayan-Sepahvand/CCR-IK) | Estimating an arm’s joint angle from a single image. The public dataset contains 999 labelled images. | [Demo](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/CCR_Demo_Short.gif) · [Data](https://github.com/Shayan-Sepahvand/CCR-IK/tree/main/dataset) |
+| [BinTracker](https://github.com/Shayan-Sepahvand/BinTracker) | Reconstructing an industrial bin’s 3D path from video using YOLOv10, camera calibration and a Kalman filter. | [Code](https://github.com/Shayan-Sepahvand/BinTracker/blob/master/track_bin.py) · [Trajectory](https://github.com/Shayan-Sepahvand/BinTracker/blob/master/results/trajectory.png) |
 
-- **Programming:** C++, Python, MATLAB
-- **Robotics:** ROS / ROS 2, MAVROS, RViz
-- **Computer Vision:** OpenCV, Visual Servoing, Feature Matching
-- **Simulation & Modeling:** MATLAB/Simulink, Cosserat-Rod Modeling
-- **Control:** Sliding-Mode Control, Fixed-Time Control, Adaptive Control, IBVS
-- **Hardware:** UAVs, Continuum Manipulators, Force/Torque Sensors, RGB-D Cameras
+## In the lab
 
----
+I build continuum arms with Nitinol backbones, Kevlar tendons and Dynamixel actuators. My flight setups include Holybro X500 and X650 quadrotors, the Parrot Bebop, Pixhawk flight controllers, NVIDIA Jetson computers and Vicon motion capture.
 
-### 🤖 Selected Projects
+I work in **C, C++, Python and MATLAB/Simulink** with ROS, ROS 2, MAVROS, Gazebo, PX4, OpenCV and TensorFlow. My [engineering projects](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/PROJECTS.md#embedded-and-industrial-control) also cover motor current control on TI C2000 microcontrollers, system identification and nonlinear control.
 
-I enjoy working on challenging robotics projects involving aerial manipulation, continuum robots, perception, and control.
+[Contributions to robotics and vision software](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/PROJECTS.md#contributions-to-forks) · [Teaching and mentorship](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/PUBLICATIONS.md#teaching-and-mentorship) · [BibTeX](https://github.com/Shayan-Sepahvand/Shayan-Sepahvand/blob/main/publications.bib)
 
-| **[Robust Vision-based Control of a Quadrotor](https://github.com/Shayan-Sepahvand/ROS-IBVS)** | **[IK Estimation of Continuum Robot](https://github.com/Shayan-Sepahvand/CCR-IK.git)** |
-| ------------------------------------------------ | ------------------------------- |
-| <div align="center">
-<img src="./output2.gif" width="400"/> </div> | <img src="./CCR_Demo_Short.gif" width="200"/> </div> |
-| **[Vision-based Landing Framework](https://github.com/Shayan-Sepahvand/quadrotor_landing.git)** | **Deep Visual Servoing of Quadrotors** |
-|<div align="center"> <img src="./output.gif" width="400"/> </div> |<div align="center"> <img src="./output3.gif" width="400"/>  </div>|
-
----
-
-### 📚 Current Research
-
-My current research investigates control and perception methods for **tendon-driven aerial continuum manipulators (TD-ACMs)**, including:
-
-- Image-Based Visual Servoing (IBVS)
-- Hybrid visual and force control
-- Robust and fixed-time control
-- Singularity-aware visual feature selection
-- Force and wrench estimation
-- Dual-arm aerial manipulation
-- Valve-turning and contact-rich manipulation
-- Continuum robot modeling using Cosserat-rod formulations
-
----
-
-### 📄 Research & Publications
-
-My research has been published and presented in robotics, control, computer vision, and autonomous-systems venues.
-
-You can find more information about my publications and research here:
-
-- 🎓 [**Google Scholar**](https://scholar.google.com/citations?user=rj90IiIAAAAJ&hl=en)
-- 🔬 **ResearchGate:** [Add your ResearchGate link]
-- 🆔 [**ORCID**](https://orcid.org/0000-0001-7023-3326)
-- 💼 [**LinkedIn**](https://ca.linkedin.com/in/shayan-sepahvand-ba9977176) 
-- 🌐 **Personal Website:** [Add your website link]
-
----
-
-### 📫 Connect With Me
-
-I am always interested in discussions and collaborations related to:
-
-**Robotics · Aerial Manipulation · Continuum Robots · Visual Servoing · Robot Control · Autonomous Systems**
-
----
-
-![Shayan Sepahvand's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shayan_Sepahvand&show_icons=true&theme=transparent)
-
-<!--
-Replace YOUR_GITHUB_USERNAME with your GitHub username.
-
-You can also replace the GIFs under ./assets/ with videos/GIFs from your own robotics projects.
--->
+*Hello · Bonjour · Guten Tag · سلام · こんにちは*
